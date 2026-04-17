@@ -1,0 +1,189 @@
+==========================================================================================
+  ALGOBALL — POLYMARKET LIVE MATCH PRICE ANALYSIS
+==========================================================================================
+
+  Matches analyzed: 15
+  Total trades: 33,157
+  Total price jumps (>5pp): 62
+
+  ────────────────────────────────────────────────────────────────────────────────
+  PRICE JUMPS (likely goals / major events)
+  ────────────────────────────────────────────────────────────────────────────────
+  Total jumps >5pp:        62
+  Upward (home/fav scores): 32
+  Downward (away scores):   30
+
+  Jump size (absolute):
+    Mean:   15.0 percentage points
+    Median: 10.9 pp
+    Min:    5.2 pp
+    Max:    69.9 pp
+    >=  5pp: 62 / 62 (100%)
+    >=  8pp: 42 / 62 (68%)
+    >= 10pp: 36 / 62 (58%)
+    >= 15pp: 22 / 62 (35%)
+    >= 20pp: 13 / 62 (21%)
+    >= 30pp: 5 / 62 (8%)
+
+  Volume during jump (2-min window):
+    Mean:   $17,477
+    Median: $7,561
+
+  ────────────────────────────────────────────────────────────────────────────────
+  NON-JUMP VOLATILITY (false positive cost)
+  ────────────────────────────────────────────────────────────────────────────────
+  Average 2-min price change (non-jump):
+    Mean across matches:   0.27 pp
+    Median across matches: 0.02 pp
+    Max non-jump move:     4.00 pp
+
+  => If you buy and sell within 2 min with no goal,
+     expected price slippage: ~0.27 pp
+
+  ────────────────────────────────────────────────────────────────────────────────
+  LIQUIDITY DURING LIVE MATCHES
+  ────────────────────────────────────────────────────────────────────────────────
+  Avg trades per 2-min:  10.4
+  Avg volume per 2-min:  $14,709
+
+  ────────────────────────────────────────────────────────────────────────────────
+  PER-MATCH DETAILS
+  ────────────────────────────────────────────────────────────────────────────────
+
+  Paris Saint-Germain FC vs. Liverpool FC [UCL]
+    Trades: 3,850 | Time: 2026-04-08 19:57 — 08:51
+    Jumps: 1 | Avg non-jump vol: 0.04pp
+      2026-04-08 20:23 | 0.79 -> 0.92 (UP 12.5pp) | trades=147 vol=$35,896
+
+  Wolverhampton Wanderers FC vs. Liverpool FC [EPL]
+    Trades: 1,662 | Time: 2026-02-21 22:32 — 01:17
+    Jumps: 6 | Avg non-jump vol: 0.29pp
+      2026-03-03 21:48 | 0.08 -> 0.48 (UP 39.3pp) | trades=37 vol=$11,951
+      2026-03-03 21:50 | 0.48 -> 0.61 (UP 13.5pp) | trades=68 vol=$10,898
+      2026-03-03 21:54 | 0.63 -> 0.15 (DOWN 48.0pp) | trades=100 vol=$15,216
+      2026-03-03 21:56 | 0.15 -> 0.08 (DOWN 7.1pp) | trades=78 vol=$10,420
+      2026-03-03 22:04 | 0.05 -> 0.75 (UP 69.9pp) | trades=72 vol=$21,560
+      2026-03-03 22:06 | 0.75 -> 0.94 (UP 18.7pp) | trades=92 vol=$41,537
+
+  Liverpool FC vs. Paris Saint-Germain FC [UCL]
+    Trades: 2,009 | Time: 2026-04-14 14:45 — 00:45
+    Jumps: 3 | Avg non-jump vol: 0.32pp
+      2026-04-14 20:25 | 0.36 -> 0.41 (UP 5.3pp) | trades=16 vol=$2,401
+      2026-04-14 20:29 | 0.46 -> 0.35 (DOWN 10.8pp) | trades=42 vol=$11,145
+      2026-04-14 20:35 | 0.35 -> 0.09 (DOWN 25.8pp) | trades=70 vol=$11,202
+
+  BV Borussia 09 Dortmund vs. Atalanta BC [UCL]
+    Trades: 2,034 | Time: 2026-02-17 14:02 — 01:31
+    Jumps: 2 | Avg non-jump vol: 0.17pp
+      2026-02-17 20:18 | 0.54 -> 0.67 (UP 13.3pp) | trades=47 vol=$16,842
+      2026-02-17 20:56 | 0.72 -> 0.89 (UP 17.1pp) | trades=98 vol=$8,707
+
+  Arsenal FC vs. Chelsea FC [EPL]
+    Trades: 2,351 | Time: 2026-03-01 16:17 — 21:38
+    Jumps: 7 | Avg non-jump vol: 0.32pp
+      2026-03-01 16:51 | 0.63 -> 0.79 (UP 16.3pp) | trades=45 vol=$37,183
+      2026-03-01 17:15 | 0.81 -> 0.55 (DOWN 25.6pp) | trades=30 vol=$4,311
+      2026-03-01 17:55 | 0.43 -> 0.61 (UP 17.6pp) | trades=41 vol=$5,133
+      2026-03-01 17:57 | 0.61 -> 0.81 (UP 20.4pp) | trades=69 vol=$19,727
+      2026-03-01 17:59 | 0.81 -> 0.87 (UP 5.7pp) | trades=77 vol=$13,577
+      2026-03-01 18:25 | 0.96 -> 0.89 (DOWN 6.6pp) | trades=105 vol=$114,706
+      2026-03-01 18:27 | 0.89 -> 1.00 (UP 10.5pp) | trades=72 vol=$51,278
+
+  Liverpool FC vs. Newcastle United FC [EPL]
+    Trades: 2,356 | Time: 2026-01-30 17:28 — 01:02
+    Jumps: 6 | Avg non-jump vol: 0.22pp
+      2026-01-31 20:34 | 0.51 -> 0.35 (DOWN 16.2pp) | trades=33 vol=$1,456
+      2026-01-31 20:36 | 0.35 -> 0.28 (DOWN 7.1pp) | trades=56 vol=$15,572
+      2026-01-31 20:40 | 0.30 -> 0.50 (UP 19.9pp) | trades=56 vol=$9,145
+      2026-01-31 20:42 | 0.50 -> 0.71 (UP 21.3pp) | trades=34 vol=$4,005
+      2026-01-31 21:26 | 0.79 -> 0.85 (UP 6.0pp) | trades=140 vol=$95,493
+      2026-01-31 21:28 | 0.85 -> 0.95 (UP 10.2pp) | trades=72 vol=$44,568
+
+  Real Madrid CF vs. FC Bayern München [UCL]
+    Trades: 2,682 | Time: 2026-04-07 19:06 — 00:06
+    Jumps: 2 | Avg non-jump vol: 0.42pp
+      2026-04-07 19:40 | 0.32 -> 0.17 (DOWN 15.6pp) | trades=79 vol=$10,927
+      2026-04-07 20:04 | 0.13 -> 0.04 (DOWN 8.5pp) | trades=81 vol=$29,572
+
+  Olympique de Marseille vs. Liverpool FC [UCL]
+    Trades: 945 | Time: 2026-01-11 22:54 — 21:56
+    Jumps: 4 | Avg non-jump vol: 0.21pp
+      2026-01-21 20:24 | 0.23 -> 0.17 (DOWN 5.5pp) | trades=34 vol=$1,143
+      2026-01-21 20:26 | 0.17 -> 0.23 (UP 5.5pp) | trades=5 vol=$2,681
+      2026-01-21 20:46 | 0.19 -> 0.13 (DOWN 6.4pp) | trades=19 vol=$1,222
+      2026-01-21 20:48 | 0.13 -> 0.08 (DOWN 5.2pp) | trades=18 vol=$4,289
+
+  Paris Saint-Germain FC vs. Newcastle United FC [UCL]
+    Trades: 2,134 | Time: 2026-01-28 11:41 — 22:06
+    Jumps: 9 | Avg non-jump vol: 0.30pp
+      2026-01-28 20:03 | 0.66 -> 0.72 (UP 5.6pp) | trades=26 vol=$1,844
+      2026-01-28 20:05 | 0.72 -> 0.63 (DOWN 8.7pp) | trades=39 vol=$24,935
+      2026-01-28 20:07 | 0.63 -> 0.75 (UP 12.3pp) | trades=24 vol=$2,411
+      2026-01-28 20:47 | 0.81 -> 0.56 (DOWN 25.9pp) | trades=14 vol=$397
+      2026-01-28 21:15 | 0.53 -> 0.42 (DOWN 10.9pp) | trades=34 vol=$3,177
+      2026-01-28 21:17 | 0.42 -> 0.48 (UP 6.2pp) | trades=19 vol=$12,376
+      2026-01-28 21:47 | 0.31 -> 0.24 (DOWN 7.3pp) | trades=49 vol=$6,242
+      2026-01-28 21:49 | 0.24 -> 0.13 (DOWN 10.4pp) | trades=33 vol=$1,467
+      2026-01-28 21:51 | 0.13 -> 0.06 (DOWN 7.3pp) | trades=34 vol=$1,095
+
+  FC Bayern München vs. Real Madrid CF [UCL]
+    Trades: 3,117 | Time: 2026-04-15 19:39 — 00:39
+    Jumps: 5 | Avg non-jump vol: 0.27pp
+      2026-04-15 19:43 | 0.53 -> 0.33 (DOWN 19.7pp) | trades=109 vol=$6,414
+      2026-04-15 20:49 | 0.07 -> 0.19 (UP 12.1pp) | trades=159 vol=$78,150
+      2026-04-15 20:51 | 0.19 -> 0.13 (DOWN 6.4pp) | trades=172 vol=$48,901
+      2026-04-15 20:53 | 0.13 -> 0.68 (UP 55.0pp) | trades=294 vol=$71,347
+      2026-04-15 20:55 | 0.68 -> 0.99 (UP 31.4pp) | trades=163 vol=$26,334
+
+  Tottenham Hotspur FC vs. Arsenal FC [EPL]
+    Trades: 2,440 | Time: 2026-02-22 14:59 — 22:14
+    Jumps: 4 | Avg non-jump vol: 0.28pp
+      2026-02-22 17:01 | 0.66 -> 0.74 (UP 7.7pp) | trades=61 vol=$13,366
+      2026-02-22 17:05 | 0.73 -> 0.64 (DOWN 8.9pp) | trades=50 vol=$3,874
+      2026-02-22 17:45 | 0.62 -> 0.81 (UP 19.1pp) | trades=22 vol=$1,261
+      2026-02-22 17:59 | 0.87 -> 0.96 (UP 9.0pp) | trades=55 vol=$9,884
+
+  Club Atlético de Madrid vs. Club Brugge KV [UCL]
+    Trades: 2,804 | Time: 2026-02-24 12:26 — 23:23
+    Jumps: 4 | Avg non-jump vol: 0.24pp
+      2026-02-24 18:06 | 0.65 -> 0.79 (UP 13.3pp) | trades=51 vol=$1,110
+      2026-02-24 18:20 | 0.80 -> 0.59 (DOWN 21.2pp) | trades=77 vol=$4,715
+      2026-02-24 18:48 | 0.53 -> 0.76 (UP 22.9pp) | trades=29 vol=$1,554
+      2026-02-24 19:16 | 0.82 -> 0.93 (UP 11.2pp) | trades=153 vol=$79,858
+
+  SK Slavia Praha vs. FC Barcelona [UCL]
+    Trades: 1,017 | Time: 2026-01-10 09:43 — 23:09
+    Jumps: 4 | Avg non-jump vol: 0.43pp
+      2026-01-21 20:09 | 0.11 -> 0.18 (UP 7.4pp) | trades=16 vol=$3,043
+      2026-01-21 20:33 | 0.26 -> 0.18 (DOWN 8.5pp) | trades=27 vol=$1,163
+      2026-01-21 20:35 | 0.18 -> 0.12 (DOWN 5.7pp) | trades=21 vol=$1,977
+      2026-01-21 21:23 | 0.14 -> 0.06 (DOWN 8.3pp) | trades=13 vol=$583
+
+  Sport Lisboa e Benfica vs. Real Madrid CF [UCL]
+    Trades: 1,482 | Time: 2026-02-04 19:33 — 22:09
+    Jumps: 1 | Avg non-jump vol: 0.34pp
+      2026-02-17 21:07 | 0.25 -> 0.11 (DOWN 14.3pp) | trades=15 vol=$373
+
+  Aston Villa FC vs. Everton FC [EPL]
+    Trades: 2,274 | Time: 2026-01-18 03:33 — 20:52
+    Jumps: 4 | Avg non-jump vol: 0.25pp
+      2026-01-18 17:01 | 0.53 -> 0.43 (DOWN 10.4pp) | trades=29 vol=$1,683
+      2026-01-18 17:03 | 0.43 -> 0.48 (UP 5.3pp) | trades=51 vol=$5,181
+      2026-01-18 17:47 | 0.44 -> 0.22 (DOWN 21.9pp) | trades=36 vol=$1,566
+      2026-01-18 17:49 | 0.22 -> 0.16 (DOWN 6.3pp) | trades=48 vol=$3,532
+
+  ================================================================================
+  STRATEGY P&L MODEL
+  ================================================================================
+
+    Precision=1% | Win $1.0 × 15.0pp = +15.0pp | Lose 99 × 0.27pp = -27.2pp | Net: -12.1pp LOSS
+
+    Precision=2% | Win $2.0 × 15.0pp = +30.1pp | Lose 98 × 0.27pp = -26.9pp | Net: +3.2pp PROFITABLE
+
+    Precision=3% | Win $3.0 × 15.0pp = +45.1pp | Lose 97 × 0.27pp = -26.6pp | Net: +18.5pp PROFITABLE
+
+    Precision=5% | Win $5.0 × 15.0pp = +75.2pp | Lose 95 × 0.27pp = -26.1pp | Net: +49.1pp PROFITABLE
+
+    Precision=10% | Win $10.0 × 15.0pp = +150.3pp | Lose 90 × 0.27pp = -24.7pp | Net: +125.6pp PROFITABLE
+
+==========================================================================================

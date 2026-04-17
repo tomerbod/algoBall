@@ -1,0 +1,118 @@
+================================================================================
+  ALGOBALL BACKTEST REPORT
+  StatsBomb Open Data Analysis
+================================================================================
+
+  Matches analyzed:     183
+  Total goals:          533
+  Total danger signals: 8778
+  Signals per match:    48.0
+  Goals per match:      2.9
+
+  Signal type breakdown:
+    PASS_INTO_BOX       :  3627 (41.3%)
+    SHOT_IN_BOX         :  2780 (31.7%)
+    CARRY_INTO_BOX      :  2077 (23.7%)
+    DRIBBLE_IN_BOX      :   284 (3.2%)
+    SHOT_HIGH_XG        :    10 (0.1%)
+
+  ──────────────────────────────────────────────────────────────────────
+  WINDOW: 30 seconds before goal (min 0.5s lead time)
+  ──────────────────────────────────────────────────────────────────────
+    Goals with signal:    360 / 533 (67.5%)
+    Goals without signal: 173
+    Signal precision:     5.43% (signals that led to goals)
+    False positive rate:  94.57%
+
+    Lead time (first signal before goal):
+      Mean:   4.9s
+      Median: 2.8s
+      Min:    0.6s
+      Max:    29.1s
+      >3s:    162/360 (45.0%)
+      >5s:    94/360 (26.1%)
+
+    Lead time (last signal before goal):
+      Mean:   2.9s
+      Median: 2.0s
+
+  ──────────────────────────────────────────────────────────────────────
+  WINDOW: 15 seconds before goal (min 0.5s lead time)
+  ──────────────────────────────────────────────────────────────────────
+    Goals with signal:    353 / 533 (66.2%)
+    Goals without signal: 180
+    Signal precision:     5.01% (signals that led to goals)
+    False positive rate:  94.99%
+
+    Lead time (first signal before goal):
+      Mean:   3.4s
+      Median: 2.5s
+      Min:    0.6s
+      Max:    14.3s
+      >3s:    143/353 (40.5%)
+      >5s:    70/353 (19.8%)
+
+    Lead time (last signal before goal):
+      Mean:   2.6s
+      Median: 1.9s
+
+  ──────────────────────────────────────────────────────────────────────
+  WINDOW: 10 seconds before goal (min 0.5s lead time)
+  ──────────────────────────────────────────────────────────────────────
+    Goals with signal:    348 / 533 (65.3%)
+    Goals without signal: 185
+    Signal precision:     4.78% (signals that led to goals)
+    False positive rate:  95.22%
+
+    Lead time (first signal before goal):
+      Mean:   3.0s
+      Median: 2.4s
+      Min:    0.6s
+      Max:    9.3s
+      >3s:    132/348 (37.9%)
+      >5s:    56/348 (16.1%)
+
+    Lead time (last signal before goal):
+      Mean:   2.5s
+      Median: 1.9s
+
+  ──────────────────────────────────────────────────────────────────────
+  WINDOW: 5 seconds before goal (min 0.5s lead time)
+  ──────────────────────────────────────────────────────────────────────
+    Goals with signal:    317 / 533 (59.5%)
+    Goals without signal: 216
+    Signal precision:     4.11% (signals that led to goals)
+    False positive rate:  95.89%
+
+    Lead time (first signal before goal):
+      Mean:   2.3s
+      Median: 2.0s
+      Min:    0.6s
+      Max:    5.0s
+      >3s:    80/317 (25.2%)
+      >5s:    0/317 (0.0%)
+
+    Lead time (last signal before goal):
+      Mean:   2.1s
+      Median: 1.8s
+
+================================================================================
+  STRATEGY VIABILITY ASSESSMENT
+================================================================================
+
+  Using 10-second pre-goal window:
+    Detection rate:       348/533 goals detected (65.3%)
+    Signals with >3s lead: 132/348 (37.9%)
+    Signal precision:      4.78%
+    Signals per goal:      16.5
+
+  Polymarket constraints:
+    Order delay:          ~3 seconds
+    Taker fee:            0.75%
+    Estimated slippage:   0.5-1.0%
+    Total cost per trade: ~1.25-1.75%
+
+  => To be profitable, the price jump after a goal must exceed ~1.75%
+     AND we need >3s of lead time on the signal.
+
+================================================================================

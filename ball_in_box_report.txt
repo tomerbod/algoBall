@@ -1,0 +1,87 @@
+================================================================================
+  ALGOBALL — BALL-IN-BOX EPISODE ANALYSIS
+================================================================================
+
+  Total ball-in-box episodes:   10271
+  Episodes ending in goal:      287 (2.8%)
+  Episodes WITHOUT goal:        9984 (97.2%)
+
+  => Precision (goal rate):     2.79%
+  => For every goal episode, there are 34.8 false alarms
+
+  ──────────────────────────────────────────────────────────────────────
+  EPISODE DURATION
+  ──────────────────────────────────────────────────────────────────────
+
+  All episodes:
+    Mean duration:   1.5s
+    Median duration: 0.7s
+
+  Goal episodes:
+    Mean duration:   0.8s
+    Median duration: 0.5s
+
+  Non-goal episodes:
+    Mean duration:   1.5s
+    Median duration: 0.7s
+
+  ──────────────────────────────────────────────────────────────────────
+  TIME FROM BALL-ENTERS-BOX TO GOAL (the trading edge)
+  ──────────────────────────────────────────────────────────────────────
+
+  Time from episode start to goal:
+    Mean:    0.8s
+    Median:  0.5s
+    Min:     0.0s
+    Max:     5.8s
+    Std:     1.0s
+    >  1s:     97 / 287 (33.8%)
+    >  2s:     37 / 287 (12.9%)
+    >  3s:     12 / 287 (4.2%)
+    >  4s:      6 / 287 (2.1%)
+    >  5s:      2 / 287 (0.7%)
+    >  7s:      0 / 287 (0.0%)
+    > 10s:      0 / 287 (0.0%)
+    > 15s:      0 / 287 (0.0%)
+    > 20s:      0 / 287 (0.0%)
+
+  ──────────────────────────────────────────────────────────────────────
+  HOW EPISODES END
+  ──────────────────────────────────────────────────────────────────────
+    clearance                :  2502 (24.4%)
+    ball_left_box            :  2232 (21.7%)
+    possession_change        :  1375 (13.4%)
+    goalkeeper               :  1170 (11.4%)
+    time_gap                 :  1162 (11.3%)
+    shot_off_target          :   772 (7.5%)
+    save                     :   489 (4.8%)
+    goal                     :   287 (2.8%)
+    foul                     :   261 (2.5%)
+    offside                  :     8 (0.1%)
+    match_end                :     7 (0.1%)
+    period_end               :     6 (0.1%)
+
+  ──────────────────────────────────────────────────────────────────────
+  EVENTS PER EPISODE
+  ──────────────────────────────────────────────────────────────────────
+
+  All episodes:  mean=2.1, median=2
+  Goal episodes: mean=3.1, median=3
+
+  ======================================================================
+  STRATEGY VIABILITY: BUY WHEN BALL ENTERS BOX
+  ======================================================================
+
+  Total episodes (= total trades):     10271
+  Episodes ending in goal:              287
+  Goals with >3s lead time:             12
+  Goal rate (precision):                2.79%
+  Tradeable goal rate (>3s lead):       0.12%
+
+  Polymarket scenario (per 100 episodes):
+    Assuming 8% avg price jump on goal
+    Assuming 1.75% round-trip cost (fees + slippage)
+    Expected profit per 100 trades: -174.1% of position
+    Break-even requires price jump: 1497.9% per goal
+
+================================================================================
